@@ -5,6 +5,7 @@ import "katex/dist/katex.min.css";
 import "katex/dist/katex.min.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { CalculatorFloatButton } from "@/components/features/calculator/calculator-float-button";
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -40,6 +41,7 @@ export default function RootLayout({
           {children}
           <CalculatorFloatButton />
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
